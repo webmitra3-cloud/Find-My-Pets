@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Sora:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'Sora', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fdf6ee 0%, #f5f4f2 45%, #f0f3f5 100%);
+  color: #0b0b0f;
+}
+
+html.dark body {
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.08), transparent 45%), #0b0b0f;
+  color: #f8f5f1;
+}
+
+.surface-glass {
+  @apply bg-white/70 backdrop-blur border border-white/40 shadow-xl;
+}
+
+html.dark .surface-glass {
+  @apply bg-white/5 border-white/10;
+}
